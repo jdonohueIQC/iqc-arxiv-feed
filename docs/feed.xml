@@ -5,7 +5,7 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:36:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:37:55 +0000</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>On the viability of transatlantic quantum entanglement distribution using combined satellite and stratospheric relay nodes</title>
@@ -28,6 +28,18 @@ Source: arXiv</description>
       <description>Abstract not available.
 
 Tracked authors: Christine Muschik
+
+Source: arXiv</description>
+    </item>
+    <item>
+      <title>A room-temperature extreme high vacuum system for trapped-ion quantum information processing</title>
+      <link>https://arxiv.org/abs/2512.11794</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2512.11794</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <author>Lewis Hahn, Nikhil Kotibhaskar, Fabien Lefebvre, Sakshee Patil, Sainath Motlakunta, Mahmood Sabooni, Rajibul Islam</author>
+      <description>Abstract not available.
+
+Tracked authors: Rajibul Islam
 
 Source: arXiv</description>
     </item>
