@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-08T19:53:09.285342+00:00",
-  "total": 126,
+  "updated": "2026-12-09T22:55:02.810615+00:00",
+  "total": 128,
   "papers": [
+    {
+      "id": "2601.23150",
+      "url": "https://arxiv.org/abs/2601.23150",
+      "pdf_url": "https://arxiv.org/pdf/2601.23150",
+      "source": "arXiv",
+      "title": "Hardware-native compact quantum electrodynamics in superconducting circuits: Exact gauge invariance from circuit topology",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Jes\u00fas M. Alcaine-Cuervo",
+          "affiliations": []
+        },
+        {
+          "name": "S. Pradhan",
+          "affiliations": []
+        },
+        {
+          "name": "E. Rico",
+          "affiliations": [
+            "Ikerbasque",
+            "University of the Basque Country",
+            "Donostia International Physics Center",
+            "European Organization for Nuclear Research"
+          ]
+        },
+        {
+          "name": "Z. Shi",
+          "affiliations": []
+        },
+        {
+          "name": "Christopher M. Wilson",
+          "affiliations": []
+        }
+      ],
+      "iqc_authors": [
+        "Christopher Wilson"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-09T08:50:49.936800",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
+    {
+      "id": "2608.13399",
+      "url": "https://arxiv.org/abs/2608.13399",
+      "pdf_url": "https://arxiv.org/pdf/2608.13399",
+      "source": "arXiv",
+      "title": "Multimode Angle-Compensated Interferometer with Long Time-Bin Delay Using a Multi-Pass Herriott Cell",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Ramy Tannous",
+          "affiliations": []
+        },
+        {
+          "name": "Stephane Vinet",
+          "affiliations": []
+        },
+        {
+          "name": "Kaylee Sherk",
+          "affiliations": []
+        },
+        {
+          "name": "Kimia Mohammadi",
+          "affiliations": []
+        },
+        {
+          "name": "Thomas D. Jennewein",
+          "affiliations": [
+            "University of Waterloo",
+            "Simon Fraser University",
+            "Institute for Quantum Computing"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Thomas Jennewein"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-09T08:50:49.936800",
+      "categories": [
+        "Optical Wireless Communication Technologies"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2606.09805",
       "url": "https://arxiv.org/abs/2606.09805",

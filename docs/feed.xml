@@ -5,8 +5,32 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:53:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:55:02 +0000</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Hardware-native compact quantum electrodynamics in superconducting circuits: Exact gauge invariance from circuit topology</title>
+      <link>https://arxiv.org/abs/2601.23150</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2601.23150</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Jesús M. Alcaine-Cuervo, S. Pradhan, E. Rico, Z. Shi, Christopher M. Wilson</author>
+      <description>Abstract not available.
+
+Tracked authors: Christopher Wilson
+
+Source: arXiv</description>
+    </item>
+    <item>
+      <title>Multimode Angle-Compensated Interferometer with Long Time-Bin Delay Using a Multi-Pass Herriott Cell</title>
+      <link>https://arxiv.org/abs/2608.13399</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2608.13399</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Ramy Tannous, Stephane Vinet, Kaylee Sherk, Kimia Mohammadi, Thomas D. Jennewein</author>
+      <description>Abstract not available.
+
+Tracked authors: Thomas Jennewein
+
+Source: arXiv</description>
+    </item>
     <item>
       <title>On the viability of transatlantic quantum entanglement distribution using combined satellite and stratospheric relay nodes</title>
       <link>https://arxiv.org/abs/2606.09805</link>
