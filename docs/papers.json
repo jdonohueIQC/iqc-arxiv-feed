@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-09T22:55:02.810615+00:00",
-  "total": 128,
+  "updated": "2026-12-11T00:50:51.668802+00:00",
+  "total": 129,
   "papers": [
+    {
+      "id": "2612.14119",
+      "url": "https://arxiv.org/abs/2612.14119",
+      "pdf_url": "https://arxiv.org/pdf/2612.14119",
+      "source": "arXiv",
+      "title": "Dipolar Ising coupling between electron and hole spin qubits in ambipolar SiMOS quantum dots",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Declan Walden",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Bohdan Khromets",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Jonathan Baugh",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Jonathan Baugh"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-10T08:27:13.731797",
+      "categories": [
+        "Quantum and electron transport phenomena"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2601.23150",
       "url": "https://arxiv.org/abs/2601.23150",
