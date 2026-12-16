@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-16T03:19:06.368546+00:00",
-  "total": 129,
+  "updated": "2026-12-16T18:30:58.206776+00:00",
+  "total": 130,
   "papers": [
+    {
+      "id": "2612.22841",
+      "url": "https://arxiv.org/abs/2612.22841",
+      "pdf_url": "https://arxiv.org/pdf/2612.22841",
+      "source": "arXiv",
+      "title": "Single-letter quantum capacity of low-noise channels",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Sujeet Bhalerao",
+          "affiliations": [
+            "University of Illinois Urbana-Champaign"
+          ]
+        },
+        {
+          "name": "Ludovico Lami",
+          "affiliations": [
+            "Scuola Normale Superiore"
+          ]
+        },
+        {
+          "name": "Felix Leditzky",
+          "affiliations": [
+            "University of Illinois Urbana-Champaign"
+          ]
+        },
+        {
+          "name": "Debbie Leung",
+          "affiliations": [
+            "University of Waterloo",
+            "Perimeter Institute"
+          ]
+        },
+        {
+          "name": "Francesco Anna Mele",
+          "affiliations": [
+            "California Institute of Technology"
+          ]
+        },
+        {
+          "name": "Graeme Smith",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        },
+        {
+          "name": "Marco Tomamichel",
+          "affiliations": [
+            "Centre for Quantum Technologies",
+            "National University of Singapore"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Debbie Leung"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.14119",
       "url": "https://arxiv.org/abs/2612.14119",
