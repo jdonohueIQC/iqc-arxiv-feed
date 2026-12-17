@@ -5,8 +5,32 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:30:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:44:49 +0000</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Magneto-Optical Trapping with a Magnetically Insensitive Excited State</title>
+      <link>https://arxiv.org/abs/2612.25609</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25609</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Forouzan Forouharmanesh, Omar Hussein, Addison Okell, Paul Del Franco, Maximus Jones, Andrew Lagno, Megan Byres, Alan O. Jamison</author>
+      <description>Abstract not available.
+
+Tracked authors: Alan Jamison
+
+Source: arXiv</description>
+    </item>
+    <item>
+      <title>Where to Place and When to Operate an Optical Ground Station: a Machine Learning Based Approach</title>
+      <link>https://arxiv.org/abs/2612.24177</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24177</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Gianluca De Santis, Hannah Thiel, Lukas Tiefenthaler, Matthias Gritzner, Kimia Mohammadi, Paul J. Godin, Agustin Sanchez, Konstantin Kravtsov, Sana Amairi‐Pyka, Thomas D. Jennewein, Eleni Diamanti, James A. Grieve, Jasminder S. Sidhu</author>
+      <description>Abstract not available.
+
+Tracked authors: Thomas Jennewein
+
+Source: arXiv</description>
+    </item>
     <item>
       <title>Single-letter quantum capacity of low-noise channels</title>
       <link>https://arxiv.org/abs/2612.22841</link>

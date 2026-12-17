@@ -1,7 +1,183 @@
 {
-  "updated": "2026-12-16T18:30:58.206776+00:00",
-  "total": 130,
+  "updated": "2026-12-17T14:44:49.783219+00:00",
+  "total": 132,
   "papers": [
+    {
+      "id": "2612.25609",
+      "url": "https://arxiv.org/abs/2612.25609",
+      "pdf_url": "https://arxiv.org/pdf/2612.25609",
+      "source": "arXiv",
+      "title": "Magneto-Optical Trapping with a Magnetically Insensitive Excited State",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Forouzan Forouharmanesh",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Omar Hussein",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Addison Okell",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Paul Del Franco",
+          "affiliations": []
+        },
+        {
+          "name": "Maximus Jones",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Andrew Lagno",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Megan Byres",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Alan O. Jamison",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Alan Jamison"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-17T07:06:39.104651",
+      "categories": [
+        "Cold Atom Physics and Bose-Einstein Condensates"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
+    {
+      "id": "2612.24177",
+      "url": "https://arxiv.org/abs/2612.24177",
+      "pdf_url": "https://arxiv.org/pdf/2612.24177",
+      "source": "arXiv",
+      "title": "Where to Place and When to Operate an Optical Ground Station: a Machine Learning Based Approach",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Gianluca De Santis",
+          "affiliations": [
+            "Centre National de la Recherche Scientifique",
+            "Sorbonne Universit\u00e9",
+            "Technology Innovation Institute",
+            "LIP6"
+          ]
+        },
+        {
+          "name": "Hannah Thiel",
+          "affiliations": []
+        },
+        {
+          "name": "Lukas Tiefenthaler",
+          "affiliations": []
+        },
+        {
+          "name": "Matthias Gritzner",
+          "affiliations": [
+            "Universit\u00e4t Innsbruck"
+          ]
+        },
+        {
+          "name": "Kimia Mohammadi",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        },
+        {
+          "name": "Paul J. Godin",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        },
+        {
+          "name": "Agustin Sanchez",
+          "affiliations": [
+            "Technology Innovation Institute"
+          ]
+        },
+        {
+          "name": "Konstantin Kravtsov",
+          "affiliations": [
+            "Technology Innovation Institute"
+          ]
+        },
+        {
+          "name": "Sana Amairi\u2010Pyka",
+          "affiliations": [
+            "Technology Innovation Institute"
+          ]
+        },
+        {
+          "name": "Thomas D. Jennewein",
+          "affiliations": [
+            "University of Waterloo",
+            "Simon Fraser University"
+          ]
+        },
+        {
+          "name": "Eleni Diamanti",
+          "affiliations": [
+            "Centre National de la Recherche Scientifique",
+            "Sorbonne Universit\u00e9",
+            "LIP6"
+          ]
+        },
+        {
+          "name": "James A. Grieve",
+          "affiliations": [
+            "Technology Innovation Institute"
+          ]
+        },
+        {
+          "name": "Jasminder S. Sidhu",
+          "affiliations": [
+            "Freie Universit\u00e4t Berlin",
+            "University of Sheffield"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Thomas Jennewein"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-17T07:06:39.104651",
+      "categories": [
+        "Optical Wireless Communication Technologies"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.22841",
       "url": "https://arxiv.org/abs/2612.22841",
