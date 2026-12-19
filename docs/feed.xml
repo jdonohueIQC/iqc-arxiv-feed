@@ -5,8 +5,32 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:29:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:42:08 +0000</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>The Quantum Limit for Learning a Fourier Component of Random Displacements</title>
+      <link>https://arxiv.org/abs/2612.29297</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29297</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Anthony M. Polloreno, Graeme Smith</author>
+      <description>Abstract not available.
+
+Tracked authors: Graeme Smith
+
+Source: arXiv</description>
+    </item>
+    <item>
+      <title>Common Access in Quantum Gray-Wyner Coding</title>
+      <link>https://arxiv.org/abs/2612.27660</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27660</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Anthony M. Polloreno, Graeme Smith</author>
+      <description>Abstract not available.
+
+Tracked authors: Graeme Smith
+
+Source: arXiv</description>
+    </item>
     <item>
       <title>Magneto-Optical Trapping with a Magnetically Insensitive Excited State</title>
       <link>https://arxiv.org/abs/2612.25609</link>

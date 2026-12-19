@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-18T14:29:55.175931+00:00",
-  "total": 132,
+  "updated": "2026-12-19T13:42:08.480387+00:00",
+  "total": 134,
   "papers": [
+    {
+      "id": "2612.29297",
+      "url": "https://arxiv.org/abs/2612.29297",
+      "pdf_url": "https://arxiv.org/pdf/2612.29297",
+      "source": "arXiv",
+      "title": "The Quantum Limit for Learning a Fourier Component of Random Displacements",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Anthony M. Polloreno",
+          "affiliations": []
+        },
+        {
+          "name": "Graeme Smith",
+          "affiliations": []
+        }
+      ],
+      "iqc_authors": [
+        "Graeme Smith"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-19T07:32:56.254426",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
+    {
+      "id": "2612.27660",
+      "url": "https://arxiv.org/abs/2612.27660",
+      "pdf_url": "https://arxiv.org/pdf/2612.27660",
+      "source": "arXiv",
+      "title": "Common Access in Quantum Gray-Wyner Coding",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Anthony M. Polloreno",
+          "affiliations": []
+        },
+        {
+          "name": "Graeme Smith",
+          "affiliations": []
+        }
+      ],
+      "iqc_authors": [
+        "Graeme Smith"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-19T07:32:56.254426",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.25609",
       "url": "https://arxiv.org/abs/2612.25609",
