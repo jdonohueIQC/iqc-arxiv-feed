@@ -1,7 +1,69 @@
 {
-  "updated": "2026-12-22T15:24:44.184525+00:00",
-  "total": 134,
+  "updated": "2026-12-23T15:20:41.184094+00:00",
+  "total": 135,
   "papers": [
+    {
+      "id": "2612.35474",
+      "url": "https://arxiv.org/abs/2612.35474",
+      "pdf_url": "https://arxiv.org/pdf/2612.35474",
+      "source": "arXiv",
+      "title": "Quantum capacity of qubit channels in Gaussian-land",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Rabsan Galib Ahmed",
+          "affiliations": []
+        },
+        {
+          "name": "Sujeet Bhalerao",
+          "affiliations": [
+            "University of Illinois Urbana-Champaign"
+          ]
+        },
+        {
+          "name": "Sungjai Lee",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        },
+        {
+          "name": "Felix Leditzky",
+          "affiliations": [
+            "University of Illinois Urbana-Champaign"
+          ]
+        },
+        {
+          "name": "Debbie W. Leung",
+          "affiliations": [
+            "University of Waterloo",
+            "Perimeter Institute"
+          ]
+        },
+        {
+          "name": "Luke Schaeffer",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        },
+        {
+          "name": "Graeme Smith",
+          "affiliations": [
+            "University of Waterloo"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Debbie Leung"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-23T07:11:59.697180",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.29297",
       "url": "https://arxiv.org/abs/2612.29297",

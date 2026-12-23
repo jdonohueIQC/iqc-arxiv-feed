@@ -5,8 +5,20 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:24:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:20:41 +0000</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Quantum capacity of qubit channels in Gaussian-land</title>
+      <link>https://arxiv.org/abs/2612.35474</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35474</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Rabsan Galib Ahmed, Sujeet Bhalerao, Sungjai Lee, Felix Leditzky, Debbie W. Leung, Luke Schaeffer, Graeme Smith</author>
+      <description>Abstract not available.
+
+Tracked authors: Debbie Leung
+
+Source: arXiv</description>
+    </item>
     <item>
       <title>The Quantum Limit for Learning a Fourier Component of Random Displacements</title>
       <link>https://arxiv.org/abs/2612.29297</link>
