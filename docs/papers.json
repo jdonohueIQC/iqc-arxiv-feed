@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-25T15:20:22.693362+00:00",
-  "total": 135,
+  "updated": "2026-12-26T14:33:12.669545+00:00",
+  "total": 136,
   "papers": [
+    {
+      "id": "2612.41202",
+      "url": "https://arxiv.org/abs/2612.41202",
+      "pdf_url": "https://arxiv.org/pdf/2612.41202",
+      "source": "arXiv",
+      "title": "An ancilla-assisted framework for frequency-encoded quantum information processing",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "St\u00e9phane Vinet",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Yujie Zhang",
+          "affiliations": [
+            "University of Waterloo",
+            "Perimeter Institute",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Thomas D. Jennewein",
+          "affiliations": []
+        }
+      ],
+      "iqc_authors": [
+        "Thomas Jennewein"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-26T06:59:12.361373",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.35474",
       "url": "https://arxiv.org/abs/2612.35474",
