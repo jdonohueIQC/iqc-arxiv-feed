@@ -5,8 +5,20 @@
     <link>https://arxiv.org/list/quant-ph/recent</link>
     <description>Papers by tracked IQC authors (arXiv + journals).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:52:45 +0000</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>Joint Source--Channel Coding over Classical--Quantum Channels: Second-Order Asymptotics and Logarithmic Terms</title>
+      <link>https://arxiv.org/abs/2612.47863</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47863</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Zahra Baghali Khanian, Masahito Hayashi, Debbie W. Leung, Farzin Salek, Graeme Smith</author>
+      <description>Abstract not available.
+
+Tracked authors: Debbie Leung
+
+Source: arXiv</description>
+    </item>
     <item>
       <title>An ancilla-assisted framework for frequency-encoded quantum information processing</title>
       <link>https://arxiv.org/abs/2612.41202</link>

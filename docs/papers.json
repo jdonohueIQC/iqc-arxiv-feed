@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-30T15:42:40.814343+00:00",
-  "total": 136,
+  "updated": "2026-12-31T15:52:45.157294+00:00",
+  "total": 137,
   "papers": [
+    {
+      "id": "2612.47863",
+      "url": "https://arxiv.org/abs/2612.47863",
+      "pdf_url": "https://arxiv.org/pdf/2612.47863",
+      "source": "arXiv",
+      "title": "Joint Source--Channel Coding over Classical--Quantum Channels: Second-Order Asymptotics and Logarithmic Terms",
+      "summary": "Abstract not available.",
+      "authors": [
+        {
+          "name": "Zahra Baghali Khanian",
+          "affiliations": [
+            "University of Waterloo",
+            "Perimeter Institute",
+            "Institute for Quantum Computing"
+          ]
+        },
+        {
+          "name": "Masahito Hayashi",
+          "affiliations": []
+        },
+        {
+          "name": "Debbie W. Leung",
+          "affiliations": []
+        },
+        {
+          "name": "Farzin Salek",
+          "affiliations": []
+        },
+        {
+          "name": "Graeme Smith",
+          "affiliations": [
+            "University of Waterloo",
+            "Institute for Quantum Computing"
+          ]
+        }
+      ],
+      "iqc_authors": [
+        "Debbie Leung"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-31T06:48:58.149507",
+      "categories": [
+        "Quantum Information and Cryptography"
+      ],
+      "matched_keywords": [
+        "tracked author"
+      ]
+    },
     {
       "id": "2612.41202",
       "url": "https://arxiv.org/abs/2612.41202",
